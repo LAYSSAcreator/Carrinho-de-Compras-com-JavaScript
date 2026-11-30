@@ -34,21 +34,44 @@
 
 
     <main>
-        <section class="cart">
-            <h2>Meu Carrinho</h2>
-            <ul id="cart-list"></ul>
-            <p id="total">Total: R$ 0</p>
-            <button id="finalizar-compra">Finalizar Compra</button>
-            
-          
-            <p style="margin-top: 15px;">
-             <a href="index.html" style="color: var(--primary-color); text-decoration: none;">← Continuar comprando</a>
-            </p>
-            <p id="mensagem-compra"></p>
-        </section>
+         <section class="cart">
+      <h2>Carrinho</h2>
+
+      <!-- Lista de itens do carrinho -->
+      <ul id="cart-list"></ul>
+
+      <!-- Valor total -->
+      <p id="total">Total: R$ 0</p>
+
+      <!-- Botão de finalização da compra -->
+      <button id="finalizar-compra">Finalizar Compra</button>
+
+      <!-- Mensagem de feedback (sucesso/erro) -->
+      <p id="mensagem-compra"></p>
+    </section>
+
+    <!-- Área de Forma de Pagamento (oculta inicialmente) -->
+<div id="aba-pagamento" style="display: none; border: 1px solid #ccc; padding: 15px; margin-top: 15px;">
+    <h3>Escolha a Forma de Pagamento</h3>
+   
+    <label>
+      <input type="radio" name="pagamento" value="Pix" checked> Pix
+    </label><br>
+   
+    <label>
+      <input type="radio" name="pagamento" value="Cartão de Crédito"> Cartão de Crédito
+    </label><br>
+   
+    <label>
+      <input type="radio" name="pagamento" value="Boleto"> Boleto Bancário
+    </label><br><br>
+ 
+    <button id="confirmar-pagamento">Confirmar Pagamento</button>
+    <button id="cancelar-pagamento" type="button">Cancelar</button>
+  </div>
+ 
     </main>
 
-   
     <footer>
         <p>&copy; 2026 Minha Loja Online</p>
     </footer>
